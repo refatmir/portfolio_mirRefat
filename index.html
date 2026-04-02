@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Refat Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gradient-to-br from-gray-900 via-purple-900 to-gray-900 text-white">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center p-5 backdrop-blur-md bg-white/10 sticky top-0">
+    <h1 class="text-2xl font-bold text-cyan-400">Refat Mir</h1>
+
+    <ul id="menu" class="hidden md:flex gap-6 font-medium">
+      <li><a href="#about" class="hover:text-cyan-400">About</a></li>
+      <li><a href="#skills" class="hover:text-cyan-400">Skills</a></li>
+      <li><a href="#projects" class="hover:text-cyan-400">Projects</a></li>
+    </ul>
+
+    <button id="menu-btn" class="md:hidden text-xl">☰</button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="flex flex-col md:flex-row items-center justify-center py-20 px-6 gap-10">
+
+    <!-- Image -->
+    <img src="photos/mir.jpg" alt="profile"
+      class="w-40 h-40 md:w-56 md:h-56 rounded-full border-4 border-cyan-400 shadow-lg glow">
+
+    <!-- Text -->
+    <div class="text-center md:text-left">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">
+        Hi, I'm <span class="text-cyan-400">Refat</span>
+      </h2>
+
+      <p id="typing" class="text-lg text-gray-300"></p>
+
+      <button class="mt-6 bg-cyan-500 hover:bg-cyan-600 px-6 py-2 rounded-lg shadow-lg">
+        Hire Me
+      </button>
+    </div>
+
+  </section>
+
+  <!-- About -->
+  <section id="about" class="px-8 py-16 text-center">
+    <h2 class="text-3xl text-cyan-400 mb-6">About Me</h2>
+
+    <p class="max-w-xl mx-auto text-gray-300">
+      I am a Full Stack Developer with experience in JavaScript, React.js, Node.js, and MySQL.
+      I love building modern web applications and APIs. I always focus on clean code and learning new technologies.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="px-8 py-16">
+    <h2 class="text-3xl text-cyan-400 mb-6 text-center">Skills</h2>
+
+    <div id="skills-container" class="grid grid-cols-2 md:grid-cols-4 gap-6"></div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="px-8 py-16">
+    <h2 class="text-3xl text-cyan-400 mb-6 text-center">Projects</h2>
+
+    <div id="projects-container" class="grid md:grid-cols-3 gap-6"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

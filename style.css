@@ -1,0 +1,18 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glow effect for image */
+.glow {
+  box-shadow: 0 0 20px #22d3ee, 0 0 40px #22d3ee;
+}
+
+/* Card animation */
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 0 15px #22d3ee;
+}
